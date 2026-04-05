@@ -1,0 +1,13 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Terraform provider binaries
+.terraform/
+
+# Sensitive variable files
+terraform.tfvars
+*.tfvars.json
